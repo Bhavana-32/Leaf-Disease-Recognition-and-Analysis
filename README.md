@@ -28,6 +28,12 @@ leaf-disease-detection/
 └─ README.md
 ```
 
+## Repository Structure
+- `src/` → Core MATLAB scripts and helper functions
+- `gui/` → Graphical User Interface (MATLAB .m and .fig files)
+- `data/` → Training and accuracy datasets (.mat files)
+- `docs/` → Project report and documentation
+
 ## Getting started
 1. Install MATLAB or Octave and Image Processing Toolbox. MATLAB is recommended.
 2. Put your dataset under `data/`. Keep large raw datasets out of git or use Git LFS.
