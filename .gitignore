@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# MATLAB
+*.asv
+*.mex*
+*.autosave
+*.m~
+
+# Data and models
+data/*
+!data/.gitkeep
+matlab/Training_Data.mat
+matlab/Accuracy_Data.mat
+*.mat
+*.h5
+*.pth
+*.pt
+
+# Notebooks and logs
+*.ipynb_checkpoint*
+logs/
+outputs/
+
+# Large media
+*.zip
+*.tar
+*.tar.gz
+
+# VS Code and editors
+.vscode/
+.idea/
